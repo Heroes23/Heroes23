@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am an AI Engineer specializing in Agentic AI Engineering. I hold a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago and I have a deep focus within the Healthcare Industry. 
+I'm an AI Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. My work focuses on developing AI-driven solutions, with a specialization in Healthcare. 
 
 I design, build, evaluate, and deploy agentic AI applications powered by LLMs. I focus on connecting agents to enterprise data, APIs and tools so they can carry out multi-step workflows.
 
