@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Machine Learning Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. My work focuses on developing, engineering, and deploying machine learning and AI-driven solutions, with a specialization in Financial Services.
+I'm a Machine Learning Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. My work focuses on developing, engineering, and deploying machine learning and AI-driven solutions.
 
 My expertise spans the end-to-end machine learning lifecycle, including data preparation, feature engineering, statistical modeling, predictive analytics, deep learning, neural networks, model training, evaluation, and inference optimization. I also work with Large Language Models (LLMs), transformer architectures, prompt engineering, fine-tuning, embeddings, retrieval-augmented generation (RAG), vector databases, and semantic search to develop intelligent, production-ready AI applications. I have additional experience exploring Agentic AI, including autonomous agents, tool calling, multi-agent orchestration, and integrations using MCP and A2A protocols.
 
