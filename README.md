@@ -1,9 +1,9 @@
 # 💫 About Me:
-I'm an AI/ML Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. My work focuses on developing AI and Machine Learning driven solutions with a specialization in Financial Services. 
+I'm a Machine Learning Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. My work focuses on developing, engineering, and deploying machine learning and AI-driven solutions, with a specialization in Financial Services.
 
-I design, build, evaluate, and deploy production-ready AI applications, with a focus on Agentic AI, LLMs, and Machine Learning Engineering. My expertise includes multi-agent orchestration, tool calling, MCP and A2A integrations, retrieval-augmented generation (RAG), vector search, predictive modeling, deep learning, neural networks, model training and evaluation, and inference optimization. 
+My expertise spans the end-to-end machine learning lifecycle, including data preparation, feature engineering, statistical modeling, predictive analytics, deep learning, neural networks, model training, evaluation, and inference optimization. I also work with Large Language Models (LLMs), transformer architectures, prompt engineering, fine-tuning, embeddings, retrieval-augmented generation (RAG), vector databases, and semantic search to develop intelligent, production-ready AI applications. I have additional experience exploring Agentic AI, including autonomous agents, tool calling, multi-agent orchestration, and integrations using MCP and A2A protocols.
 
-I combine a foundation in applied mathematics, data engineering, statistical learning, and transformer architectures with hands-on software and ML engineering to build end-to-end AI and LLM applications, intelligent agents, and production machine learning systems.
+Combining a strong foundation in applied mathematics, statistics, data engineering, and computational modeling with hands-on ML and software engineering, I build end-to-end machine learning systems and LLM-powered applications that translate complex data into scalable, practical business solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaed-hussain-b7237339/) 
