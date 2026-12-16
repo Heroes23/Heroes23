@@ -1,9 +1,11 @@
 # 💫 About Me:
-I'm a Machine Learning Engineer with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago. I specialize in Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization; developing and deploying predictive models and intelligent systems to solve complex business problems.
+I'm a Machine Learning Engineer with 4+ years of experience building and deploying machine learning systems, with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago.
 
-My expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, deep learning, neural networks, NLP, language modeling, transformer architectures, LLM fine-tuning, and mathematical and computational optimization, including hyperparameter tuning, model training, evaluation, and inference optimization.
+I specialize in Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization, developing predictive models and intelligent systems to solve complex business problems across healthcare, insurance, and technology.
 
-Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on machine learning and software engineering experience, I build end-to-end ML systems that transform complex structured and unstructured data into scalable, production-ready solutions.
+My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, retrieval-augmented generation (RAG), and computational optimization. My experience also includes model training, evaluation, performance analysis, and building scalable machine learning pipelines.
+
+Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on machine learning and software engineering experience, I build end-to-end ML solutions that transform complex structured and unstructured data into actionable insights and production-ready applications.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaed-hussain-b7237339/) 
