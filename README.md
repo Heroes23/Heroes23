@@ -3,7 +3,7 @@ I'm a Machine Learning Engineer with 4+ years of experience building and deployi
 
 I specialize in Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization, developing predictive models and intelligent systems to solve complex business problems across healthcare.
 
-My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, retrieval-augmented generation (RAG), and computational optimization. My experience also includes model training, evaluation, performance analysis, and building scalable machine learning pipelines.
+My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, retrieval-augmented generation (RAG), and computational optimization. My experience also includes model training, evaluation, performance analysis, and building scalable machine learning pipelines and ai agents. 
 
 Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on machine learning and software engineering experience, I build end-to-end ML solutions that transform complex structured and unstructured data into actionable insights and production-ready applications.
 
