@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Machine Learning Engineer building and deploying machine learning systems, with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago.
+I'm a Machine Learning Engineer building and deploying machine learning systems and ai agents, with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago.
 
 I specialize in Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization, developing predictive models and intelligent systems to solve complex business problems across healthcare, insurance, and technology. 
 
