@@ -1,9 +1,9 @@
 # 💫 About Me:
-I'm a Machine Learning Engineer building and deploying machine learning systems and AI agents, with a B.S. in Applied Mathematics from the University of Illinois Chicago and a Data Engineering Certificate from the University of Chicago.
+I'm a **Machine Learning Engineer** building and deploying machine learning systems and AI agents, with a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
 
-I specialize in Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization, developing predictive models and intelligent systems to solve complex business problems across healthcare, insurance, and technology. 
+I specialize in **Applied Machine Learning, Natural Language Processing (NLP)/Large Language Models (LLMs), and Optimization**, developing predictive models and intelligent systems to solve complex business problems across healthcare, insurance, and technology.
 
-My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, retrieval-augmented generation (RAG), and computational optimization. My experience also includes model training, evaluation, performance analysis, building scalable machine learning pipelines, and agentic AI. 
+My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, retrieval-augmented generation (RAG), and computational optimization. I also have experience in model training and evaluation, performance analysis, scalable ML pipelines, and agentic AI development.
 
 Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on machine learning and software engineering experience, I build end-to-end ML solutions that transform complex structured and unstructured data into actionable insights and production-ready applications.
 
