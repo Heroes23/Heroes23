@@ -1,7 +1,7 @@
 # 💫 About Me:
 I'm an **AI/Machine Learning Engineer** specializing in Applied MLE, NLP/LLMs, Agentic AI, and Optimization with experience building, training, and deploying machine learning models, LLM-powered applications, and intelligent AI agent systems. I hold a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
 
-I develop intelligent AI systems, multi-agent applications, predictive models, and scalable production-ready solutions to solve complex business problems across healthcare, insurance, and technology. 
+I develop intelligent AI systems, advanced machine learning models, multi-agent applications, and scalable production-ready solutions to solve complex business problems across healthcare, insurance, and technology.
 
 My technical expertise spans the end-to-end AI/ML engineering lifecycle, including feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, neural networks, NLP, transformer architectures, LLMs, retrieval-augmented generation (RAG), AI agent development, multi-agent systems, agent orchestration, tool calling, Model Context Protocol (MCP), and agentic workflows. I also have experience in model training and evaluation, performance analysis, computational optimization, scalable ML pipelines, and deploying production-ready AI applications.
 
