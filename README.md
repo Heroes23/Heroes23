@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an **AI/Machine Learning Engineer** specializing in Generative AI, NLP/LLMs, and Agentic AI, with experience building, training, and deploying machine learning models, LLM-powered applications, and intelligent AI agent systems. I hold a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
+I'm an **AI/Machine Learning Engineer** specializing in Generative AI, NLP/LLMs, Agentic AI, Applied MLE, and Optimization with experience building, training, and deploying machine learning models, LLM-powered applications, and intelligent AI agent systems. I hold a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
 
 I specialize in Generative AI, Natural Language Processing (NLP)/Large Language Models (LLMs), and Agentic AI, developing intelligent AI systems, multi-agent applications, predictive models, and scalable production-ready solutions to solve complex business problems across healthcare, insurance, and technology. 
 
