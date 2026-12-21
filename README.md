@@ -5,7 +5,7 @@ I specialize in Generative AI, Natural Language Processing (NLP)/Large Language 
 
 My technical expertise spans the end-to-end AI/ML engineering lifecycle, including Generative AI, LLM integration, NLP, transformer architectures, retrieval-augmented generation (RAG), embeddings, AI agents, multi-agent systems, and agent orchestration. My machine learning expertise includes feature engineering, statistical modeling, classification, regression, ensemble learning, AutoML, ranking and recommendation systems, explainable AI, deep learning, and neural networks. I also have experience in model training and evaluation, performance optimization, scalable ML pipelines, and deploying production-ready AI applications and intelligent systems. 
 
-Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on machine learning and software engineering experience, I build end-to-end ML solutions that transform complex structured and unstructured data into actionable insights and production-ready applications.
+Combining a strong foundation in applied mathematics, statistics, and data engineering with hands-on AI/ML engineering and software development experience, I build end-to-end AI solutions that transform complex structured and unstructured data into intelligent systems, scalable applications, and production-ready AI products.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaed-hussain-b7237339/) 
