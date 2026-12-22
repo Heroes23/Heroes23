@@ -1,7 +1,7 @@
 # 💫 About Me:
-I'm a **Machine Learning Engineer** specializing in Applied Machine Learning, NLP/LLMs, and Optimization, with 4+ years of experience building, training, evaluating, and deploying machine learning models across healthcare, insurance, and technology. I hold a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
+I'm a **Machine Learning Engineer** specializing in AutoML, ranking, explainable AI, and agentic personalization systems. I build, train, evaluate, and deploy machine learning models across healthcare, insurance, and technology. I hold a B.S. in Applied Mathematics from the **University of Illinois Chicago** and a Data Engineering Certificate from the **University of Chicago**.
 
-I develop machine learning models and scalable ML systems to solve complex business problems, with experience spanning AutoML, ranking, explainable AI, and agentic personalization systems.
+I develop machine learning models and scalable ML systems to solve complex business problems, with experience spanning Applied Machine Learning, NLPs/LLMs, Agentic AI, and Optimization.
 
 My technical expertise spans the end-to-end machine learning lifecycle, including feature engineering, predictive modeling, model development, neural networks, deep learning, NLP, language model development and customization, model training and evaluation, hyperparameter optimization, agentic AI, retrieval-augmented generation (RAG) systems, and model context protocol (MCP).
 
